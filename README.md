@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Leo
 
-<!--
-**leocoding0326/leocoding0326** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack developer in Fort Dodge, Iowa. I work as a technician at a fiber internet provider, and I build software for the problems I see on the job.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Vornix Activate](https://portfolio-one-dusky-43.vercel.app/work/activate)** lets fiber customers turn on their own internet service. They scan a code, pick a plan and activate from their phone, with no technician visit. The code is private, but the case study covers how it works, what I chose and what went wrong along the way.
+
+**[Home server](https://portfolio-one-dusky-43.vercel.app/work/home-server)** is an old computer I rebuilt with Rocky Linux and Docker to run my own tools.
+
+## What I use
+
+TypeScript, React, Next.js, Redux Toolkit, PostgreSQL, Prisma, Tailwind CSS, Docker, Linux
+
+## Get in touch
+
+I'm open to remote developer roles. I speak Spanish and English.
+
+[Portfolio](https://portfolio-one-dusky-43.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/leonel-gonzalez-504a8837a/) | leocoding0326@gmail.com
